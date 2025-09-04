@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-655b7bc9eec58a7cd66e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ACR38Reader",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ACR38Reader::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ACR38Reader-Debug-07393c7b5d05eca6070d.json",
+					"name" : "ACR38Reader",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ACR38Reader_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ACR38Reader_autogen-Debug-fe2fa8e329f935d4e068.json",
+					"name" : "ACR38Reader_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ACR38Reader_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ACR38Reader_autogen_timestamp_deps-Debug-c690b5749b253450d5d8.json",
+					"name" : "ACR38Reader_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/alexey/ACR38Reader/build/Desktop-Debug",
+		"source" : "/home/alexey/ACR38Reader"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

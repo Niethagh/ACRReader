@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+35267a40abb5d34e416573c9e6251c1c ACR38Reader_autogen/timestamp
+26861689cf2e5cafb1e708b5ce3936ca CMakeFiles/ACR38Reader_autogen
+26861689cf2e5cafb1e708b5ce3936ca CMakeFiles/ACR38Reader_autogen_timestamp_deps
